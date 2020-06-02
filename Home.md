@@ -7,4 +7,4 @@ Ej.: **Nombre de Paciente:** Santarelli, Julio Nicolás | **Documento:** 31.359.
 
 **## Ubicación de botones**
 * **Acciones globales:** Los botones son textuales y se localizan al nivel del plex-title que engloba la sección.
-* **Formularios:** Los botones acompañan el formulario en cuestión, situándose al final de éste.
+* **Formularios/ABM:** Los botones acompañan el formulario en cuestión, situándose al final de éste.
