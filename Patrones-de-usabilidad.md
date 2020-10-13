@@ -19,7 +19,7 @@ Esta sección tiene como objetivo la construcción y tipificación de escenarios
 
 **Profundización o drill-down**
 
-# **## 2. Ámbitos según tipología**
+# **## 2. Flujo según tipología**
 
 **## Asistencial**
 
