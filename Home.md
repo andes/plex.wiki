@@ -10,7 +10,7 @@ Ej.: **Nombre de Paciente:** Santarelli, Julio Nicolás | **Documento:** 31.359.
 * **Formularios/ABM:** Los botones acompañan el formulario en cuestión, situándose al final de éste.
 
 **## Alertas, alarmas y recordatorios**<br>
-**Componentes de la info en una alerta**
+**Componentes de la info en una alerta**<br>
 Palabra de señal (palabra clave o anzuelo)
 Naturaleza del peligro (descripción del porqué de la alerta)
 Instrucción (qué acciones ejecutar para evitar situaciones indeseadas)
