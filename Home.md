@@ -2,8 +2,8 @@ Bienvenidos a la wiki de Plex!
 Ésta sección tiene como objetivo brindar respuestas a aquellos lineamientos que actúan en el armado de una pantalla y que no están contemplados propiamente en los componentes sino en la convivencia entre los mismos. Se cubren aspectos como:
 
 **## Diseño de información** __(UX Writer)__<br>
-** Los datos de diferente tipo situados en una misma línea de texto, se dividen con un pipe '|'.<br>
-Ej.: **Nombre de Paciente:** Santarelli, Julio Nicolás | **Documento:** 31.359.294
+Los datos de diferente tipo situados en una misma línea de texto, se dividen con un pipe '|'.<br>
+**Ej.:** Nombre de Paciente: Santarelli, Julio Nicolás | **Documento:** 31.359.294
 
 **## Alertas, alarmas y recordatorios**<br>
 **Componentes de la info en una alerta**<br>
@@ -13,6 +13,7 @@ Ej.: **Nombre de Paciente:** Santarelli, Julio Nicolás | **Documento:** 31.359.
 <li>Instrucción (qué acciones ejecutar para evitar situaciones indeseadas)</li>
 <li>Consecuencias (qué ocurrirá si se ignora)</li>
 </ul>
+
 **Más info:** https://slides.com/andes/deck-9-12-16-18-26-28-42-49-51-66#/0/10
 
 **## Layout/Templates: Compositivas**
