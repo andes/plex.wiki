@@ -3,7 +3,7 @@ Bienvenidos a la wiki de Plex!
 
 **## Diseño de información** __(UX Writer)__<br>
 Los datos de diferente tipo situados en una misma línea de texto, se dividen con un pipe '|'.<br>
-**Ej.:** Nombre de Paciente: Santarelli, Julio Nicolás | **Documento:** 31.359.294
+**Ej.: Nombre de Paciente:** Santarelli, Julio Nicolás | **Documento:** 31.359.294
 
 **## Alertas, alarmas y recordatorios**<br>
 **Componentes de la info en una alerta**<br>
