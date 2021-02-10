@@ -14,7 +14,7 @@ Consecuencias (qué ocurrirá si se ignora)<br>
 
 **Más info:** https://slides.com/andes/deck-9-12-16-18-26-28-42-49-51-66#/0/10
 
-**## Compositivas**
+**## Layout/Templates: Compositivas**
 
 **Ubicación de botones**<br>
 * **Acciones globales:** Los botones son textuales y se localizan al nivel del plex-title que engloba la sección.<br>
