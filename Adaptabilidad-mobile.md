@@ -42,5 +42,5 @@ para desplegar información.
 
 **plex-modal:** Debe abarcar todo el espacio de la pantalla. Se emplea para toma de decisión sensible o que altera el flujo de la app.
 
-**plex-info: **No presenta problemas en visualización.  
+**plex-info:** No presenta problemas en visualización.  
 
