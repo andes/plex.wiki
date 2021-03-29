@@ -2,17 +2,16 @@ Recursos para optimización de espacio / coherencia compositiva
 
 **Secuencialidad/navegabilidad**
 
-(main > sidebar | plex-layout: Atributo [foco] y [aspect] del layout)
+(main > sidebar | plex-layout: [Atributo [foco] y [aspect] del layout](https://www.andes.gob.ar/plex/doc/components/PlexLayoutComponent.html))
 
 
 
 **Solapamiento/superposición**
 
-(mostrar/ocultar componentes mediante interacción | *mobile, *responsive
+(mostrar/ocultar componentes mediante interacción | [directiva mobile](https://www.andes.gob.ar/plex/doc/directives/MobileDirective.html), [directiva responsive](https://www.andes.gob.ar/plex/doc/directives/ResponsiveDirective.html)
 
 
 plex-dropdown, plex-help, plex-accordion, detail [collapse])
-
 
 
 **Apilamiento**
@@ -21,7 +20,8 @@ plex-dropdown, plex-help, plex-accordion, detail [collapse])
 
 ***
 ## 1. Nivel Layout
-**plex-layout:** El layout se desdobla en dos pantallas (el sidebar pasa a ser una nueva pantalla). Y a partir de allí se profundiza la cantidad de niveles necesarios (en lo posible no más de tres niveles ver lineamiento de patrones de usabilidad). El friso se mantiene fijo mientras se scrollea el contenido.
+**plex-layout:** El layout se desdobla en dos pantallas (el sidebar pasa a ser una nueva pantalla). Y a partir de allí se profundiza la cantidad de niveles necesarios (en lo posible no más de tres niveles ver lineamiento de patrones de usabilidad). 
+**Nota:** Procurar mantener fijo el friso (selector 'main') mientras se scrollea el contenido.
 
 ![secuencia-mobile](https://ui.andes.gob.ar/assets/img/template-listado-mobile.png)
 
