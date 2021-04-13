@@ -3,10 +3,10 @@
 ## Lineamientos
 
 ### Nivel UI
-#### Diseño UI inclusivo: desde el boceto hasta el prototipo
+#### Diseño UI inclusivo: del boceto al prototipo
 
 ### Nivel Componentes
-#### Maquetado y buenas prácticas desde el HTML/CSS
+#### Maquetado y buenas prácticas HTML/CSS
 
 ### Nivel interfaz
-####
+#### Jerarquización, agrupamiento e interactividad
