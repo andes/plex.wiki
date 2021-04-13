@@ -31,6 +31,8 @@ Es la práctica inclusiva que garantiza que los productos digitales, y especialm
 * HTML semántico<br>
 _Pertinencia en el uso de tags y atributos HTML_
 * Imágenes con texto alternativo
+* Pertinencia en el uso de clases CSS<br>
+_(Ej: visibility: hidden vs. display: none)_
 * Subtitulado / transcripciones
 * Etiquetas e indicaciones en formularios<br>
 _Contrastes óptimos, valores lumínicos mínimos aceptables, no uso de degrades_
