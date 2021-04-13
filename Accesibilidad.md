@@ -28,7 +28,8 @@ Es la práctica inclusiva que garantiza que los productos digitales, y especialm
 
 ## Lineamientos transversales
 #### Aspecto perceptivo
-* HTML semántico
+* HTML semántico<br>
+_Pertinencia en el uso de tags y atributos HTML_
 * Imágenes con texto alternativo
 * Subtitulado / transcripciones
 * Etiquetas e indicaciones en formularios<br>
