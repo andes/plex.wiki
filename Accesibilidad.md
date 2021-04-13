@@ -1,5 +1,21 @@
 ## Intro
+#### Qué es la accesibilidad web?
+Es la práctica inclusiva que garantiza que los productos digitales, y especialmente su contenido, estén diseñados y desarrollados para ser utilizados por una amplia gama de personas, incluidas aquellas con alguna disminución en sus capacidades, ya sea visual, motora, auditiva, del habla o cognitiva.
+
+#### En materia de accesibilidad, ANDES aspira a ser:
+* Perceptible
+* Operable
+* Entendible
+* Robusta
+
 ## Tipos de discapacidades
+### Para quiénes estamos diseñando
+* Ceguera, en cualquiera de sus grados
+* Daltonismo o problemas con el procesamiento del color
+* Sordera o audición disminuida
+* Discapacidad motriz que afecta a la utilización de pantallas o dispositivos
+* Problemas relacionados con la compresión o el procesamiento de la información
+
 ## Lineamientos
 
 ### Nivel UI
