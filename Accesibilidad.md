@@ -16,7 +16,7 @@ Es la práctica inclusiva que garantiza que los productos digitales, y especialm
 * Discapacidad motriz que afecta a la utilización de pantallas o dispositivos
 * Problemas relacionados con la compresión o el procesamiento de la información
 
-## Lineamientos
+## Lineamientos por niveles compositivos
 ### Nivel UI
 #### Diseño UI inclusivo: del boceto al prototipo
 
@@ -31,8 +31,8 @@ Es la práctica inclusiva que garantiza que los productos digitales, y especialm
 * HTML semántico
 * Imágenes con texto alternativo
 * Subtitulado / transcripciones
-* Etiquetas e indicaciones en formularios
-* Contrastes, valores lumínicos, no uso de degrades
+* Etiquetas e indicaciones en formularios<br>
+_Contrastes óptimos, valores lumínicos mínimos aceptables, no uso de degrades_
 * Legibilidad y [lecturabilidad](https://medium.com/refracci%C3%B3n-3/la-importancia-de-dise%C3%B1ar-para-la-lecturabilidad-4e1e93485a3d)<br>
 _Familias sans serif, interlineados, interletrados, grosores de astas, etc_
 * Contenido escalable
