@@ -9,7 +9,7 @@ Es la práctica inclusiva que garantiza que los productos digitales, y especialm
 * Robusta
 
 ## Tipos de discapacidades
-### Para quiénes estamos diseñando
+#### A quiénes buscamos incluir en ANDES:
 * Ceguera, en cualquiera de sus grados
 * Daltonismo o problemas con el procesamiento del color
 * Sordera o audición disminuida
