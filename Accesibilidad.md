@@ -8,8 +8,8 @@ Es la práctica inclusiva que garantiza que los productos digitales, y especialm
 * Entendible
 * Robusta
 
-## Tipos de discapacidades
-#### A quiénes buscamos incluir en ANDES:
+## A quiénes buscamos incluir en ANDES
+#### Personas con alguna de las siguientes discapacidades:
 * Ceguera, en cualquiera de sus grados
 * Daltonismo o problemas con el procesamiento del color
 * Sordera o audición disminuida
