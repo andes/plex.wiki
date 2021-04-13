@@ -21,7 +21,7 @@ Es la práctica inclusiva que garantiza que los productos digitales, y especialm
 #### Diseño UI inclusivo: del boceto al prototipo
 
 ### Nivel Componentes
-#### Maquetado y buenas prácticas HTML/CSS
+#### Maquetado y buenas prácticas HTML/CSS/JS
 
 ### Nivel interfaz
 #### Jerarquización, agrupamiento e interactividad
@@ -32,7 +32,9 @@ Es la práctica inclusiva que garantiza que los productos digitales, y especialm
 * Imágenes con texto alternativo
 * Subtitulado / transcripciones
 * Etiquetas e indicaciones en formularios
-* Contrastes
+* Contrastes, valores lumínicos, no uso de degrades
+* Legibilidad y [lecturabilidad](https://medium.com/refracci%C3%B3n-3/la-importancia-de-dise%C3%B1ar-para-la-lecturabilidad-4e1e93485a3d)<br>
+_Familias sans serif, interlineados, interletrados, grosores de astas, etc_
 * Contenido escalable
 
 #### Aspecto operativo
@@ -45,12 +47,12 @@ Es la práctica inclusiva que garantiza que los productos digitales, y especialm
 * Hipervínculos descriptivos
 
 #### Aspecto del entendimiento
-* Lenguaje definido
+* Lenguaje definido, lecturabilidad
 * Comportamiento predictivo de elementos
 * Navegación consistente
 * Notificaciones de errores y confirmación claras y útiles 
 
-#### Robustez
+#### Aspecto de la robustez
 * HTML válido
-* ARIA Markup en componentes dinámicos
-_elementos emergentes, formularios y carruseles_
+* ARIA Markup en componentes dinámicos<br>
+_Elementos emergentes, formularios y carruseles_
