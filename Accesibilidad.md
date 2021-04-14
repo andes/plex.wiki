@@ -47,7 +47,7 @@ _Contrastes óptimos, valores lumínicos mínimos aceptables, no uso de degrades
 * Legibilidad y [lecturabilidad](https://medium.com/refracci%C3%B3n-3/la-importancia-de-dise%C3%B1ar-para-la-lecturabilidad-4e1e93485a3d)<br>
 _Familias sans serif, interlineados, interletrados, grosores de astas, etc_
 * Contenido escalable<br>
-_Permitir user-scale, elementos y [textos zoomeables|https://www.washington.edu/accessibility/checklist/enlarged-text/]_
+_Permitir user-scale, elementos y [textos zoomeables](https://www.washington.edu/accessibility/checklist/enlarged-text/)_
 
 #### Aspecto operativo
 * Posibilidad de operar sólo con teclado
