@@ -15,6 +15,11 @@ Es la práctica inclusiva que garantiza que los productos digitales, y especialm
 * Sordera o audición disminuida
 * Discapacidad motriz que afecta a la utilización de pantallas o dispositivos
 * Problemas relacionados con la compresión o el procesamiento de la información
+* Convulsiones (especialmente epilepsia fotosensible)
+
+#### Otras barreras
+* Incidentales (ej.: un usuario que padece insomnio)
+* Contextuales (ej.: un usuario en un ambiente ruidoso o con baja conectividad)
 
 ## Lineamientos por niveles compositivos
 ### Nivel UI
