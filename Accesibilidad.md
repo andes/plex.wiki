@@ -53,8 +53,8 @@ _Permitir user-scale, elementos y [textos zoomeables](https://www.washington.edu
 #### Aspecto operativo
 * Posibilidad de operar sólo con teclado
 * Indicador de foco
-* sliders, scrolls controlables
-* títulos de secciones
+* Sliders, scrolls controlables
+* Títulos de secciones
 * Saltar contenidos repetidos
 * Alternativas para encontrar contenido
 * Hipervínculos descriptivos
