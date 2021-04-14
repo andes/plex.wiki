@@ -69,3 +69,10 @@ _Permitir user-scale, elementos y [textos zoomeables](https://www.washington.edu
 * HTML válido
 * ARIA Markup, ARIA Roles<br>
 _Útil en elementos dinámicos, emergentes y/o solapados que [no brindan información suficiente](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles)_
+
+## Checklist
+#### Checklist a nivel componentes
+* https://inclusive-components.design/
+
+#### Checklist transversales
+* https://www.a11yproject.com/checklist/
