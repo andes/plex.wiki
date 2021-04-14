@@ -36,8 +36,9 @@ Es la práctica inclusiva que garantiza que los productos digitales, y especialm
 * HTML semántico<br>
 _Pertinencia en el uso de [tags y atributos HTML](https://developer.mozilla.org/es/docs/Learn/Accessibility/HTML)_
 * Imágenes con texto alternativo
-* Pertinencia en el [uso de clases CSS](https://medium.com/@matuzo/writing-css-with-accessibility-in-mind-8514a0007939)<br>
-_(Ej: visibility: hidden vs. display: none)_
+_El uso del [atributo `alt` y `longdesc`](https://www.washington.edu/accessibility/checklist/images/)_
+* CSS Accesible<br>
+_Pertinencia y cautela en el [uso de clases y propiedades CSS](https://medium.com/@matuzo/writing-css-with-accessibility-in-mind-8514a0007939)_
 * Subtitulado / transcripciones
 _Para contenido multimedia, videos, audios, infografías interactivas_
 * Validación de formularios<br>
