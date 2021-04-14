@@ -35,12 +35,12 @@ Es la práctica inclusiva que garantiza que los productos digitales, y especialm
 #### Aspecto perceptivo
 * HTML semántico<br>
 _Pertinencia en el uso de [tags y atributos HTML](https://developer.mozilla.org/es/docs/Learn/Accessibility/HTML)_
-* Imágenes con texto alternativo
+* Imágenes con texto alternativo<br>
 _El uso del [atributo `alt` y `longdesc`](https://www.washington.edu/accessibility/checklist/images/)_
 * CSS Accesible<br>
 _Pertinencia y cautela en el [uso de clases y propiedades CSS](https://medium.com/@matuzo/writing-css-with-accessibility-in-mind-8514a0007939)_
 * Subtitulado / transcripciones<br>
-_Para contenido multimedia, videos, audios, infografías interactivas_
+_Tratamiento del [contenido multimedia(videos, audios, interactivos)](https://www.washington.edu/accessibility/checklist/multimedia/)_
 * Validación de formularios<br>
 _Estructurar, etiquetar e indicar según [recomendaciones para formularios](https://www.washington.edu/accessibility/checklist/forms/)_
 * Cromaticidad accesible<br>
