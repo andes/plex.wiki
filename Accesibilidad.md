@@ -34,16 +34,20 @@ Es la práctica inclusiva que garantiza que los productos digitales, y especialm
 ## Lineamientos transversales
 #### Aspecto perceptivo
 * HTML semántico<br>
-_Pertinencia en el uso de tags y atributos HTML_
+_Pertinencia en el uso de [tags y atributos HTML](https://developer.mozilla.org/es/docs/Learn/Accessibility/HTML)_
 * Imágenes con texto alternativo
-* Pertinencia en el uso de clases CSS<br>
+* Pertinencia en el [uso de clases CSS](https://medium.com/@matuzo/writing-css-with-accessibility-in-mind-8514a0007939)<br>
 _(Ej: visibility: hidden vs. display: none)_
 * Subtitulado / transcripciones
-* Etiquetas e indicaciones en formularios<br>
+_Para contenido multimedia, videos, audios, infografías interactivas_
+* Validación de formularios<br>
+_Estructurar, etiquetar e indicar según [recomendaciones para formularios](https://www.washington.edu/accessibility/checklist/forms/)_
+* Cromaticidad accesible<br>
 _Contrastes óptimos, valores lumínicos mínimos aceptables, no uso de degrades_
 * Legibilidad y [lecturabilidad](https://medium.com/refracci%C3%B3n-3/la-importancia-de-dise%C3%B1ar-para-la-lecturabilidad-4e1e93485a3d)<br>
 _Familias sans serif, interlineados, interletrados, grosores de astas, etc_
-* Contenido escalable
+* Contenido escalable<br>
+_Permitir user-scale, elementos y [textos zoomeables|https://www.washington.edu/accessibility/checklist/enlarged-text/]_
 
 #### Aspecto operativo
 * Posibilidad de operar sólo con teclado
