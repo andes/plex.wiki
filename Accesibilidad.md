@@ -67,5 +67,5 @@ _Permitir user-scale, elementos y [textos zoomeables](https://www.washington.edu
 
 #### Aspecto de la robustez
 * HTML válido
-* ARIA Markup en componentes dinámicos<br>
-_Elementos emergentes, formularios y carruseles_
+* ARIA Markup, ARIA Roles<br>
+_Útil en elementos dinámicos, emergentes y/o solapados que [no brindan información suficiente](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles)_
