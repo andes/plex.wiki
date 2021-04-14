@@ -17,8 +17,8 @@ Es la práctica inclusiva que garantiza que los productos digitales, y especialm
 * Problemas relacionados con la compresión o el procesamiento de la información
 * Convulsiones (especialmente epilepsia fotosensible)
 
-#### Otras barreras
-* Incidentales (ej.: un usuario que padece insomnio)
+#### Otras barreras que pueden ser temporales/situacionales
+* Incidentales (ej.: un usuario que padece insomnio o se quebró un brazo)
 * Contextuales (ej.: un usuario en un ambiente ruidoso o con baja conectividad)
 
 ## Lineamientos por niveles compositivos
