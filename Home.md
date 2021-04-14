@@ -1,10 +1,10 @@
 Bienvenidos a la wiki de Plex!
-Ésta sección tiene como objetivo brindar respuestas a aquellos lineamientos que actúan en el armado de una pantalla y que no están contemplados propiamente en los componentes sino en la convivencia entre los mismos. Se cubren aspectos como:
-**## <a href="https://github.com/andes/plex/wiki/Accesibilidad">Accesibilidad</a>**
+Ésta sección tiene como objetivo brindar respuestas a aquellos lineamientos que actúan en el armado de una pantalla y que no están contemplados propiamente en los componentes sino en la convivencia entre los mismos. Se cubren aspectos como:<br>
+## <a href="https://github.com/andes/plex/wiki/Accesibilidad">Accesibilidad</a>
 <hr>
-**## <a href="https://github.com/andes/plex/wiki/Adaptabilidad-mobile">Adaptabilidad mobile</a>**
-<hr>
-## <a href="https://github.com/andes/plex/wiki/Patronde-de-usabilidad">Patrones de usabilidad</a>
+## <a href="https://github.com/andes/plex/wiki/Adaptabilidad-mobile">Adaptabilidad mobile</a>
+<hr
+## <a href="https://github.com/andes/plex/wiki/Patrones-de-usabilidad">Patrones de usabilidad</a>
 <hr>
 **## Diseño de información** __(UX Writer)__<br>
 Los datos de diferente tipo situados en una misma línea de texto, se dividen con un pipe '|'.<br>
