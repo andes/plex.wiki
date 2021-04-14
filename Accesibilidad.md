@@ -39,7 +39,7 @@ _Pertinencia en el uso de [tags y atributos HTML](https://developer.mozilla.org/
 _El uso del [atributo `alt` y `longdesc`](https://www.washington.edu/accessibility/checklist/images/)_
 * CSS Accesible<br>
 _Pertinencia y cautela en el [uso de clases y propiedades CSS](https://medium.com/@matuzo/writing-css-with-accessibility-in-mind-8514a0007939)_
-* Subtitulado / transcripciones
+* Subtitulado / transcripciones<br>
 _Para contenido multimedia, videos, audios, infografías interactivas_
 * Validación de formularios<br>
 _Estructurar, etiquetar e indicar según [recomendaciones para formularios](https://www.washington.edu/accessibility/checklist/forms/)_
