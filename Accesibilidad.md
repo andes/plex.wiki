@@ -74,13 +74,10 @@ _Útil en elementos dinámicos, emergentes y/o solapados que [no brindan informa
 #### Checklist a nivel componentes
 * https://inclusive-components.design/
 
-#### Checklist transversales
+#### Checklist globales/transversales
 * https://www.a11yproject.com/checklist/
 
 #### Checklist ANDES
-##### Contenido
-- [ ] Lenguaje sencillo
-
 ##### Lectura de la pantalla
 - [ ] Jerarquíazación de los elementos (el tabeo matchea el orden visual)
 - [ ] Distribución (cercanía y agrupamiento de elementos)
