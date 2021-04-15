@@ -3,9 +3,7 @@ Bienvenidos a la wiki de Plex!
 ### <a href="https://github.com/andes/plex/wiki/Accesibilidad">Accesibilidad</a>
 ### <a href="https://github.com/andes/plex/wiki/Adaptabilidad-mobile">Adaptabilidad mobile</a>
 ### <a href="https://github.com/andes/plex/wiki/Patrones-de-usabilidad">Patrones de usabilidad</a>
-### Diseño de información __(UX Writer)__<br>
-Los datos de diferente tipo situados en una misma línea de texto, se dividen con un pipe '|'.<br>
-Ej.: Nombre de Paciente:** Santarelli, Julio Nicolás | **Documento:** 31.359.294
+### <a href="https://github.com/andes/plex/wiki/UX-Writting"Diseño de información __(UX Writer)__<br>
 ### Alertas, alarmas y recordatorios <br>
 Componentes de la info en una alerta<br>
 <ul>
