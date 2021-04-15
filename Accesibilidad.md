@@ -70,9 +70,23 @@ _Permitir user-scale, elementos y [textos zoomeables](https://www.washington.edu
 * ARIA Markup, ARIA Roles<br>
 _Útil en elementos dinámicos, emergentes y/o solapados que [no brindan información suficiente](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles)_
 
-## Checklist
+## Checklists
 #### Checklist a nivel componentes
 * https://inclusive-components.design/
 
 #### Checklist transversales
 * https://www.a11yproject.com/checklist/
+
+#### Checklist ANDES
+##### Contenido
+- [ ] Lenguaje sencillo
+
+##### Lectura de la pantalla
+- [ ] Jerarquíazación de los elementos (el tabeo matchea el orden visual)
+- [ ] Distribución (cercanía y agrupamiento de elementos)
+- [ ] Uso de un `title` general para presentar la pantalla
+- [ ] Uso de headings y/o `plex-label` para contenidos secundarios
+- [ ] Diferenciar acciones de links. Notificar apertura de nuevas pestañas.
+- [ ] Elementos emergentes perceptibles (alertas, notificaciones)
+- [ ] Autofoco sólo cuando es necesario
+ 
