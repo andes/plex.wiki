@@ -87,3 +87,9 @@ _Útil en elementos dinámicos, emergentes y/o solapados que [no brindan informa
 - [ ] Elementos emergentes perceptibles (alertas, notificaciones)
 - [ ] Autofoco sólo cuando es necesario
  
+#### Prioridades a resolver
+- [ ] HTML Válido
+- [ ] Aria Markup
+- [ ] Atributo alt en imágenes y elementos gráficos
+- [ ] Etiquetas label en formularios
+
