@@ -67,6 +67,7 @@ _Permitir user-scale, elementos y [textos zoomeables](https://www.washington.edu
 
 #### Aspecto de la robustez
 * HTML válido
+_Jerarquización mediante <a href="https://www.w3.org/WAI/tutorials/page-structure/headings/">headings</a>_
 * ARIA Markup, ARIA Roles<br>
 _Útil en elementos dinámicos, emergentes y/o solapados que [no brindan información suficiente](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles)_
 
