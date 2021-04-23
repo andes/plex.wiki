@@ -78,7 +78,7 @@ _Útil en elementos dinámicos, emergentes y/o solapados que [no brindan informa
 #### Checklist globales/transversales
 * https://www.a11yproject.com/checklist/
 
-#### Checklist ANDES
+## Checklist ANDES
 ##### Lectura de la pantalla
 - [ ] Jerarquíazación de los elementos (el tabeo matchea el orden visual)
 - [ ] Distribución (cercanía y agrupamiento de elementos)
@@ -94,3 +94,24 @@ _Útil en elementos dinámicos, emergentes y/o solapados que [no brindan informa
 - [ ] Atributo alt en imágenes y elementos gráficos
 - [ ] Etiquetas label en formularios
 
+## Lineamientos de accesibilidad en ANDES
+### Formularios
+- Evitar inputs de formularios sin labels
+- No se permiten inputs con placeholders que funcionan como labels
+- Las notificaciones (de ayuda, errores) se implementan con [aria-describedby](https://www.w3.org/WAI/WCAG21/Techniques/aria/ARIA1.html)
+
+### Componentes colapsables
+#### TABS
+#### Agregar roles correspondientes
+- role="tablist" al contenedor de las tabs (otorga semántica al elemento, detectando la cantidad de pestañas)
+- role="tab" al elementos tabeable de la pestaña (identifica al <li> como pestaña)
+- role="presentation" para que el sr ignore la semantica de la <ul> (que no diga lista, que diga lista de pestañas)
+
+#### Agregar arias correspondientes
+- aria-selected (sr menciona la pestaña activa)
+- aria-label (sr menciona descripción del título y botones "cerrar")
+
+#### Agregar funcionalidad accesible por teclado
+- Focusable con tab
+- Keydown para que con enter se acceda a la pestaña activa
+- Navegación entre tabs con arrows (flechas del teclado)
