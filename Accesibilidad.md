@@ -104,14 +104,14 @@ _Útil en elementos dinámicos, emergentes y/o solapados que [no brindan informa
 #### TABS
 #### Agregar roles correspondientes
 - role="tablist" al contenedor de las tabs (otorga semántica al elemento, detectando la cantidad de pestañas)
-- role="tab" al elementos tabeable de la pestaña (identifica al <li> como pestaña)
-- role="presentation" para que el sr ignore la semantica de la <ul> (que no diga lista, que diga lista de pestañas)
+- role="tab" al elementos tabeable de la pestaña (identifica al `<li>` como pestaña)
+- role="presentation" para que el screen-reader ignore la semantica de la `<ul>` (que no diga lista, que diga lista de pestañas)
 
 #### Agregar arias correspondientes
-- aria-selected (sr menciona la pestaña activa)
-- aria-label (sr menciona descripción del título y botones "cerrar")
+- aria-selected (screen-reader menciona la pestaña activa)
+- aria-label (screen-reader menciona descripción del título y botones "cerrar")
 
 #### Agregar funcionalidad accesible por teclado
 - Focusable con tab
-- Keydown para que con enter se acceda a la pestaña activa
+- Agregar evento keydown para que con enter se acceda a la pestaña activa
 - Navegación entre tabs con arrows (flechas del teclado)
