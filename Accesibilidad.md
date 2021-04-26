@@ -24,6 +24,10 @@ Es la práctica inclusiva que garantiza que los productos digitales, y especialm
 ## Lineamientos por niveles compositivos
 ### Nivel UI
 #### Diseño UI inclusivo: del boceto al prototipo
+##### **Orden visual:**
+1. **Listados**
+* Mantener botoneras dentro de los items que integran los listados (de modo que el screen-reader los perciba en orden sin recurrir a tabindex)
+* Evitar uso de botoneras junto a sets de pestañas dado que alteran el orden de lectura del screen-reader
 
 ### Nivel Componentes
 #### Maquetado y buenas prácticas HTML/CSS/JS
