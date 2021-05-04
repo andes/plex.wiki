@@ -18,6 +18,47 @@ La representación utilizada sera un complemento para la caja de texto, se verá
 **Semántica de mensaje**
 Seguir la secuencia de acciones del usuario
 
+
+### **Lineamiento: Caso mensajes en general**
+En el caso común de todas las pantallas se encuentran diferentes tipos de mensajes para comenzar
+una acción y en el peor de los casos, no existe tal mensaje.
+Algunos de estos mensajes se ven visualizando el modulo principal o en pantallas laterales/secundarias
+
+#### Primero caso: 
+Mensajes de ayuda: No aparece en todas las pantallas. Cuando se ve visualizado
+se muestra de manera diferentes.
+
+#### Segundo caso:
+Mensajes de ayuda: No existe en los modulos
+
+#### Tercer caso:
+Mensajes rde ayuda: Se repiten en diferentes pantallas
+
+### Lineamiento: Contenido del mensaje
+Actualmente los mensajes estan comprendidos por un título, un subtítulo y un icono
+que acompaña. Este tipo de descripción no aparece en todas las pantallas y a su vez
+se muestran de maneras diferentes. Ej: diferentes tipos de iconos.
+
+#### Primero caso: 
+Mensaje compuesto por una caja de texto “completa” Es decir, siguiendo
+un lineamiento de orden y jerarquia
+
+#### Segundo caso:
+Mensajes sobre el campo de texto, en una línea. De tipo explicativos
+
+#### Tercer caso:
+Mensajes con iconos arbitrarios
+
+## Mejoras
+• Los mensajes deben estar en todas las pantallas como guía para el usuario
+• El mensaje debe ser único. Y se debe visualizar solo en la pantalla principal.
+• En caso de pantalla compartida/laterales. El mensaje se debe mostrar en
+donde ocurre la primera acción.
+• En los campos de textos se puede incorporar palabras claves como ayuda
+pero no el mensaje principal que lleve a la acción.
+• Iconos provenientes del UI KIT o nuevos, relacionados con el mensaje en
+contexto aportando un marco contextual.
+
 ## Estructuración de datos a nivel contenido
 Los datos de diferente tipo situados en una misma línea de texto, se dividen con un pipe '|'.<br>
 **Ej.:** Nombre de Paciente:** Santarelli, Julio Nicolás | **Documento:** 31.359.294
