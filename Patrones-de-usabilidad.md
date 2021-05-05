@@ -33,7 +33,7 @@ Búsqueda,refinamiento y selección del insumo A
 3. **Acción clave** que posibilita navegar al siguiente circuito
 (La confirmación se encuentra implícita con la mera selección del insumo)
 
-**### Nodo central**
+### Nodo central
 1. Búsqueda, refinamiento y selección del insumo B
 2. Previsualización de datos del insumo seleccionado
 (puede darse un drill-down que implique otra secuencia recursiva)
