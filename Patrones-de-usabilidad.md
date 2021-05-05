@@ -4,7 +4,7 @@ Esta sección tiene como objetivo la construcción y tipificación de escenarios
 
 1. NAVEGACIÓN
 2. SECUENCIALIDAD: 
-**Recursividad: **Búsqueda-Selección-(Visualización)-Operación-Validación
+**Recursividad:** Búsqueda-Selección-(Visualización)-Operación-Validación
 **Direccionalidad:** En profundidad/vertical (drill-down de algún aspecto del insumo, hay un cambio de contexto, no necesariamente una navegación) | **Horizontal: **
 3. ÁMBITOS: Se corresponde con una instancia del primer nivel de secuencialidad recursiva.
 4. MOMENTOS: Lo establece la instancia dentro de la secuencialidad en la que esté operando. Inicial, activo-inactivo, reposo / búsqueda, visualización, operativo
