@@ -3,6 +3,6 @@ Bienvenidos a la wiki de Plex!
 ### <a href="https://github.com/andes/plex/wiki/Accesibilidad">Accesibilidad</a>
 ### <a href="https://github.com/andes/plex/wiki/Adaptabilidad-mobile">Adaptabilidad mobile</a>
 ### <a href="https://github.com/andes/plex/wiki/Patrones-de-usabilidad">Patrones de usabilidad</a>
-### <a href="https://github.com/andes/plex/wiki/UX-Writting">Diseño de información (UX Writting)</a><br>
+### <a href="https://github.com/andes/plex/wiki/UX-Writting">Diseño de información (UX Writing)</a><br>
 ### <a href="https://github.com/andes/plex/wiki/Notificaciones">Alertas, alarmas y recordatorios</a><br>
 ### <a href="https://github.com/andes/plex/wiki/Lineamientos-compositivos">Lineamientos compositivos</a>
