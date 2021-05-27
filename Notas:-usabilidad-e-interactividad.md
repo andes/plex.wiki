@@ -13,7 +13,7 @@ _Dividido en dos grupos :_
 - Solo en una instancia hay posibilidad de editar los textos
 
 **Ejemplos:**
-![](<img src="https://i.ibb.co/NWVvvxK/Notas-01.png" alt="Notas-01" border="0">) ![](<img src="https://i.ibb.co/s9CN0bx/Notas-02.png" alt="Notas-02" border="0">)
+![](<img src="https://i.ibb.co/s9CN0bx/Notas-02.png" alt="Notas-02" border="0">)
 
 En base a las situaciones relevadas, se desarrollo un listado de **"errores-mejoras"**
 para detectar aquellas acciones que necesitan un ajuste o revisión...
