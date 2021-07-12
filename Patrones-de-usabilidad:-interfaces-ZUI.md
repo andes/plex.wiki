@@ -1,5 +1,5 @@
 ## Qué es una ZUI?
-Un ZUI es un tipo de interfaz gráfica de usuario (GUI). Los elementos de información aparecen directamente en un escritorio virtual infinito (generalmente creado con gráficos vectoriales), en lugar de ventanas. Los usuarios pueden desplazar la visión por la superficie virtual en dos dimensiones y acercar / alejar la visión sobre los objetos de interés.
+Es una tipología de interfaz gráfica de usuario (GUI) en la cual los elementos informativos son desplegados en un escritorio o lienzo virtual permitiendo una multiplicidad de interacciones como click, zoom, rotaciones, mouseover, selecciones simples/múltiples entre otras. La interactividad sobre el componente principal genera una serie de eventos que motorizan la navegación y posibilitan el propósito exploratorio de éste tipo de interfaces.
 
 ## Cómo las utilizamos en ANDES?
 Principalmente en el marco de un módulos exploratorios o de navegación: visualización de la HUDS, visualización episódica en Internación, mapa de turnos y agendas. También existen propuestas ZUI en diversos prototipos.
@@ -10,10 +10,10 @@ Todos los componentes principales de las interfaces exploratorias se construyen 
 * **Punto:** representa la mínima unidad gráfica dentro del componente principal o lienzo virtual.
 * **Cluster:** es un recurso visual que agrupa varios puntos que comparten una misma coordenada dentro del lienzo virtual.
 * **Segmento:** es un conjunto de puntos interelacionados que se extienden bajo una misma variable (por ej.: el tiempo).
-* **Área:** 
+* **Área:** se corresponde con una superficie que engloba una serie de elementos definiendo un sub-grupo (por ej.: un recorte temporal, una zona corporal, una región en un mapa, un sector en un plano)
  
 # Lineamiento principal / idea rectora
-Se jerarquiza la línea de tiempo enmarcándola en un cabezal con filtros, entendiendo que es el recurso disparador del resto de la interacciones presentes en la pantalla. Luego se destina y subdivide el panel principal con la lógica listado-detalle, para alojar el resultado de la interacciones que ocurren dentro del componente principal (zoomeos, filtrados, selección de tracks, puntos, rangos, clusters).
+Se jerarquiza el componente principal, entendiendo que es el recurso disparador del resto de la interacciones presentes en la pantalla como mouseover, zooms, recortes, clicks o selecciones. Estos eventos pueden posibilitar la aparición de diferentes recursos tanto a nivel layout como a nivel gráfico. Luego se destina y subdivide el panel principal con la lógica listado-detalle, para alojar el resultado de la interacciones que ocurren dentro del componente principal (zoomeos, filtrados, selección de puntos, clusters, rangos, tracks/layers, áreas).
 
 ## Lineamientos no visuales
 a. Foco:
@@ -41,4 +41,13 @@ Se delinea a partir del componente principal (o main-feature) como por ejemplo: 
 * Recursos visuales de identificación/diferenciación: cromaticidad, iconografía, aspectos formales, recursos tipográficos (uso de iniciales y números en clusters).
 * Recursos interactivos: zoomeos, filtrados, selección de tracks, puntos, rangos (áreas), clusters.
 
+## Los componentes y sus estados
+_Alteraciones en la percepción de los elementos como respuesta ante eventos e interacciones que pueden ocurrir en el lienzo virtual._
+_Son representaciones (mayormente visuales) que operan complementarias al foco y enfatizan el aspecto jerárquico, partitivo y asociativo del elemento._
+_Un componente o elemento gráfico puede experimentar 4 fases:_
+* **Reposo:** 
+* **Hover:**
+* **Activo:**
+* **Seleccionado:**
+_Un componente puede alterar su estado como respuesta a una interacción u evento que ocurre sobre otro elemento y que lo involucra de manera indirecta (por caracter asociativo, jerárquico o partitivo)_
  
