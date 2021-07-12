@@ -1,5 +1,5 @@
 ## Qué es una ZUI?
-Es una tipología de interfaz gráfica de usuario (GUI) en la cual los elementos informativos son desplegados en un escritorio o lienzo virtual permitiendo una multiplicidad de interacciones como click, zoom, rotaciones, mouseover, selecciones simples/múltiples entre otras. La interactividad sobre el componente principal genera una serie de eventos que motorizan la navegación y posibilitan el propósito exploratorio de éste tipo de interfaces.
+Es una tipología de interfaz gráfica de usuario (GUI) en la cual los elementos informativos son desplegados sobre un escritorio o lienzo virtual posiblitando una multiplicidad de interacciones _(click, zoom, rotaciones, desplazamientos, mouseover, selecciones, etc.)_. La interactividad sobre el componente principal dispara eventos que motorizan la navegación y propician su propósito exploratorio.
 
 ## Cómo las utilizamos en ANDES?
 Principalmente en el marco de un módulos exploratorios o de navegación: visualización de la HUDS, visualización episódica en Internación, mapa de turnos y agendas. También existen propuestas ZUI en diversos prototipos.
