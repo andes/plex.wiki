@@ -12,21 +12,22 @@ Todos los componentes principales de las interfaces exploratorias se construyen 
 * **Segmento:** es un conjunto de puntos interelacionados que se extienden bajo una misma variable (por ej.: el tiempo).
 * **Área:** se corresponde con una superficie que engloba una serie de elementos definiendo un sub-grupo (por ej.: un recorte temporal, una zona corporal, una región en un mapa, un sector en un plano)
  
-# Lineamiento principal / idea rectora
-Se jerarquiza el componente principal, entendiendo que es el recurso disparador del resto de la interacciones presentes en la pantalla como mouseover, zooms, recortes, clicks o selecciones. Estos eventos pueden posibilitar la aparición de diferentes recursos tanto a nivel layout como a nivel gráfico. Luego se destina y subdivide el panel principal con la lógica listado-detalle, para alojar el resultado de la interacciones que ocurren dentro del componente principal (zoomeos, filtrados, selección de puntos, clusters, rangos, tracks/layers, áreas).
+## Lineamiento principal / idea rectora
+Al ofrecer una pantalla visualmente enriquecida, el propósito a nivel usabilidad es facilitar una interpretación rápida y sintética de un universo complejo. Esta primera lectura o barrido, permite al usuario discernir y focalizar en un recorte de información deseado.
+Se jerarquiza el componente principal, entendiendo que es el recurso disparador de la navegación de información que ocurre en la pantalla. Estas secuencias de información pueden posibilitar la aparición de diferentes recursos tanto a nivel layout _(paneles emergentes)_ como a nivel gráfico (alteraciones cromática, formales, etc.). Se recurre a visualizaciones preliminares _(mouse over sobre puntos, clusters, rangos, tracks/layers y áreas)_ y se destina el panel lateral al detalle del producto de las interacciones que ocurren dentro del componente principal.
 
 ## Lineamientos no visuales
-a. Foco:
-b. Drill down: La profundización de la información a partir del recorte dado por el recurso principal.
-c. Lo partitivo, lo asociativo y lo jerárquico
+* a. **Foco:**
+* b. **Drill down:** La profundización de la información a partir del recorte dado por el recurso principal.
+* c. **Lo partitivo, lo asociativo y lo jerárquico**
 - Partes:
 - Asociaciones: representaciones asociativas entre puntos (trastorno-medicamentos, solicitudes-procedimientos)
 - Jerarquías:
-d. Noción cronológica (recurso complementario): La incorporación de una representación (o natación) visual cronológica.
-e. Noción no-lineal: representaciones visuales sin sentido cronológico (por ejemplo: una notación de grafo). 
-f. Concepción de un esquema visual que sea:
-- Escalable: Permitir la visualización de los registros de salud de un paciente extendidos en el tiempo desde una consulta hasta su HUDS entera.
-- Customizable:  Posibilitar múltiples accesos a la información a partir de interacciones sobre el timeline y operaciones sobre los tracks (aditivas, comparativas, selectivas) sumado a las combinaciones que el usuario desee realizar. (conceptos con organizaciones, ámbitos, episodios, consultas, camas, turnos, etc.).
+* d. **Noción cronológica _(recurso complementario)_:** La incorporación de una representación (o natación) visual cronológica.
+* e. **Noción no-lineal:** representaciones visuales sin sentido cronológico (por ejemplo: una notación de grafo). 
+* f. **Concepción de un esquema visual que sea:**
+- **Escalable:** Permitir la visualización de los registros de salud de un paciente extendidos en el tiempo desde una consulta hasta su HUDS entera.
+- **Customizable:** Posibilitar múltiples accesos a la información a partir de interacciones sobre el timeline y operaciones sobre los tracks (aditivas, comparativas, selectivas) sumado a las combinaciones que el usuario desee realizar. (conceptos con organizaciones, ámbitos, episodios, consultas, camas, turnos, etc.).
 
 ## Compositivamente
 ### Layouting
