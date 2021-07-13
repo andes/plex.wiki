@@ -17,7 +17,7 @@ Al ofrecer una pantalla visualmente enriquecida, el propósito a nivel usabilida
 Se jerarquiza el componente principal, entendiendo que es el recurso disparador de la navegación de información que ocurre en la pantalla. Estas secuencias de información pueden posibilitar la aparición de diferentes recursos tanto a nivel layout _(paneles emergentes)_ como a nivel gráfico (alteraciones cromática, formales, etc.). Se recurre a visualizaciones preliminares _(mouse over sobre puntos, clusters, rangos, tracks/layers y áreas)_ y se destina el panel lateral al detalle del producto de las interacciones que ocurren dentro del componente principal.
 
 ## Lineamientos no visuales
-* a. **Foco:**
+* a. **Foco:** La selección actual, la unidad que es el centro de atención en un momento dado.
 * b. **Drill down:** La profundización de la información a partir del recorte dado por el recurso principal.
 * c. **Lo partitivo, lo asociativo y lo jerárquico**
 - Partes:
