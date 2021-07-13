@@ -38,7 +38,7 @@ Se delinea a partir del componente principal (o main-feature) como por ejemplo: 
 * Navegación de lo macro a lo micro (de lo general a lo preliminar, de lo preliminar a lo particular).
 
 ### Interactividad
-* Recursos a nivel layout: Despliegue/retracción de paneles, popovers, paneles emergentes
+* Recursos a nivel layout: Despliegue/retracción de paneles, tooltips, popovers, hints, otros paneles emergentes
 * Recursos visuales de identificación/diferenciación: cromaticidad, iconografía, aspectos formales, recursos tipográficos (uso de iniciales y números en clusters).
 * Recursos interactivos: zoomeos, filtrados, selección de tracks, puntos, rangos (áreas), clusters.
 
