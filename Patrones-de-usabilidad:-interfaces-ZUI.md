@@ -28,21 +28,21 @@ Se jerarquiza el componente principal, entendiendo que es el recurso disparador 
 * f. **Concepción de un esquema visual que sea:**
 - **Escalable:** Permitir la visualización de los registros de salud de un paciente extendidos en el tiempo desde una consulta hasta su HUDS entera.
 - **Customizable:** Posibilitar múltiples accesos a la información a partir de interacciones sobre el timeline y operaciones sobre los tracks (aditivas, comparativas, selectivas) sumado a las combinaciones que el usuario desee realizar. (conceptos con organizaciones, ámbitos, episodios, consultas, camas, turnos, etc.).
+- g. **Accesibilidad**
 
-## Compositivamente
+## Compositivamente: jerarquía, agrupamiento y ordenamiento visual (a desarrollar)
 ### Layouting
 Se delinea a partir del componente principal (o main-feature) como por ejemplo: una línea de tiempo, un mapa, un cuerpo humano.
 
-### Jerarquía, agrupamiento y ordenamiento visual
-## Navegabilidad y secuencialidad
+### Navegabilidad y secuencialidad
 * Navegación de lo macro a lo micro (de lo general a lo preliminar, de lo preliminar a lo particular).
 
-## Layouting e interactividad
+### Interactividad
 * Recursos a nivel layout: Despliegue/retracción de paneles, popovers, paneles emergentes
 * Recursos visuales de identificación/diferenciación: cromaticidad, iconografía, aspectos formales, recursos tipográficos (uso de iniciales y números en clusters).
 * Recursos interactivos: zoomeos, filtrados, selección de tracks, puntos, rangos (áreas), clusters.
 
-## Los componentes y sus estados
+### Los componentes y sus estados
 _Alteraciones en la percepción de los elementos como respuesta ante eventos e interacciones que pueden ocurrir en el lienzo virtual._
 _Son representaciones (mayormente visuales) que operan complementarias al foco y enfatizan el aspecto jerárquico, partitivo y asociativo del elemento._
 _Un componente o elemento gráfico puede experimentar 4 fases:_
