@@ -23,7 +23,7 @@ Se jerarquiza el componente principal, entendiendo que es el recurso disparador 
 - Partes:
 - Asociaciones: representaciones asociativas entre puntos (trastorno-medicamentos, solicitudes-procedimientos)
 - Jerarquías:
-* d. **Noción cronológica _(recurso complementario)_:** La incorporación de una representación (o natación) visual cronológica.
+* d. **Noción cronológica _(recurso complementario)_:** La incorporación de una representación (o notación) visual cronológica.
 * e. **Noción no-lineal:** representaciones visuales sin sentido cronológico (por ejemplo: una notación de grafo). 
 * f. **Concepción de un esquema visual que sea:**
 - **Escalable:** Permitir la visualización de los registros de salud de un paciente extendidos en el tiempo desde una consulta hasta su HUDS entera.
@@ -40,7 +40,7 @@ Se delinea a partir del componente principal (o main-feature) como por ejemplo: 
 ### Interactividad
 * Recursos a nivel layout: Despliegue/retracción de paneles, tooltips, popovers, hints, otros paneles emergentes
 * Recursos visuales de identificación/diferenciación: cromaticidad, iconografía, aspectos formales, recursos tipográficos (uso de iniciales y números en clusters).
-* Recursos interactivos: zoomeos, filtrados, selección de tracks, puntos, rangos (áreas), clusters.
+* Recursos interactivos: zoomeos, paneos, filtrados, selección de tracks, puntos, rangos (áreas), clusters.
 
 ### Los componentes y sus estados
 _Alteraciones en la percepción de los elementos como respuesta ante eventos e interacciones que pueden ocurrir en el lienzo virtual._
