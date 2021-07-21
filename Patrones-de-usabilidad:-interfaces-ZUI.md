@@ -14,7 +14,7 @@ Todos los componentes principales de las interfaces exploratorias se construyen 
  
 ## Lineamiento principal / idea rectora
 Al ofrecer una pantalla visualmente enriquecida, el propósito a nivel usabilidad es facilitar una interpretación rápida y sintética de un universo complejo. Esta primera lectura o barrido, permite al usuario discernir y focalizar en un recorte de información deseado.
-Se jerarquiza el componente principal, entendiendo que es el recurso disparador de la navegación de información que ocurre en la pantalla. Estas secuencias de información pueden posibilitar la aparición de diferentes recursos tanto a nivel layout _(paneles emergentes)_ como a nivel gráfico (alteraciones cromática, formales, etc.). Se recurre a visualizaciones preliminares _(mouse over sobre puntos, clusters, rangos, tracks/layers y áreas)_ y se destina el panel lateral al detalle del producto de las interacciones que ocurren dentro del componente principal.
+Se jerarquiza el componente principal, entendiendo que es el recurso disparador de la navegación de información que ocurre en la pantalla. Estas secuencias de información pueden posibilitar la aparición de diferentes recursos tanto a nivel layout _(paneles emergentes)_ como a nivel gráfico (alteraciones cromática, formales, etc.). Se recurre a visualizaciones preliminares _(mouse over sobre puntos, clusters, rangos, tracks/layers y áreas)_ y se destina el panel lateral tanto para operaciones CRUD como para visualizar el detalle de las interacciones que ocurren dentro del componente principal.
 
 ## Lineamientos no visuales
 * a. **Foco:** La selección actual, la unidad que es el centro de atención en un momento dado.
