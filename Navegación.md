@@ -1,8 +1,8 @@
 ##  **Botón volver. Relevamiento**
 
-El usuario debe seguir las normas y convenciones de la plataforma sobre la que esta implementado 
-el sistema, para que no se tenga que preguntar el significado de las palabras, situaciones o acciones 
-del mismo. _La manera en la que nosotros le hablamos a nuestro usuario_
+El usuario debe seguir las normas y convenciones de la plataforma sobre la que se esta poniendo en practica 
+el sistema, para que no se tenga que preguntar el significado de las palabras, situaciones o acciones del mismo. 
+_La manera en la que nosotros le hablamos a nuestro usuario_
 
 Los diferentes componentes de la interfaz deben ser consistentes y mantener un mismo estilo
 a través de las distintas pantallas del sistema. Ejemplo: Todos los botones deberían comportarse 
@@ -16,7 +16,7 @@ _Ejemplo: pusimos mal alguna contraseña, clave, estamos por eliminar algun arch
 
 ***
 En el caso de **ANDES**, se utiliza el componente como botón de navegación para "volver atras".
-Como consecuencia se comienzan a visualizar varias dificualtades en la plataforma, algunas de ellas son:
+Como consecuencia se comienzan a visualizar varias dificultades en la plataforma, algunas de ellas son:
 1. No cumple con una **paleta cromática** apropiada y que corresponda a un sistema
 2. No conserva una **tipología** única 
 3. Su **contexto** varia según el espacio “libre” en cada pantalla
@@ -27,12 +27,14 @@ Como consecuencia se comienzan a visualizar varias dificualtades en la plataform
 
 - El botón deberá estar ubicado junto a un plex title, respetando este orden:
 <img src="https://i.ibb.co/3CKcTBK/contexto-15.jpg" alt="contexto-15" border="0">
-Teniendo en cuenta que muchas veces los títulos se ubican sobre la **nav bar**, utilizar este componente como
+Teniendo en cuenta que muchas veces los títulos se ubican sobre la nav bar, utilizar este componente como
 contexto del módulo y no como un contenedor de título. Tal como muestra este ejemplo:
 <img src="https://i.ibb.co/9cZY5H9/nav-bar-16.jpg" alt="nav-bar-16" border="0">
 Entonces el título tendría la función de "explicar" lo que se muestra en pantalla
+ <br />
+<br />
 
-- Cuando la pantalla no contenga plex title y solo se visualice un campo de texto, 
+ - Cuando la pantalla no contenga plex title y solo se visualice un campo de texto, 
 se deberá generar un título para esa pantalla. Si se respeta este orden, se implementa el caso anterior.
 
 
