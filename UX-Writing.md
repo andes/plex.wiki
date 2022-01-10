@@ -32,7 +32,7 @@ se muestra de manera diferentes.
 Mensajes de ayuda: No existe en los modulos
 
 #### Tercer caso:
-Mensajes rde ayuda: Se repiten en diferentes pantallas
+Mensajes de ayuda: Se repiten en diferentes pantallas
 
 ### Lineamiento: Contenido del mensaje
 Actualmente los mensajes estan comprendidos por un título, un subtítulo y un icono
