@@ -34,7 +34,7 @@ Mensajes de ayuda: No existe en los modulos
 #### Tercer caso:
 Mensajes de ayuda: Se repiten en diferentes pantallas
 
-![](img src="https://i.ibb.co/GpW30R2/Uxwriting-Mensajes-06.jpg)
+https://i.ibb.co/GpW30R2/Uxwriting-Mensajes-06.jpg - https://i.ibb.co/JKJXBT0/Uxwriting-Mensajes-12.jpg
 
 ### Lineamiento: Contenido del mensaje
 Actualmente los mensajes estan comprendidos por un título, un subtítulo y un icono
@@ -50,6 +50,8 @@ Mensajes sobre el campo de texto, en una línea. De tipo explicativos
 
 #### Tercer caso:
 Mensajes con iconos arbitrarios
+
+https://i.ibb.co/wySJdR1/Uxwriting-Mensajes-13.jpg - https://i.ibb.co/5M1fRGL/Uxwriting-Mensajes-15.jpg
 
 ## Mejoras
 * Los mensajes deben estar en todas las pantallas como guía para el usuario
