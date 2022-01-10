@@ -22,7 +22,7 @@ Seguir la secuencia de acciones del usuario
 ### **Lineamiento: Caso mensajes en general**
 En el caso común de todas las pantallas se encuentran diferentes tipos de mensajes para comenzar
 una acción y en el peor de los casos, no existe tal mensaje.
-Algunos de estos mensajes se ven visualizando el modulo principal o en pantallas laterales/secundarias
+Algunos de estos se ven visualizando el modulo principal o pantallas laterales/secundarias
 
 #### Primero caso: 
 Mensajes de ayuda: No aparece en todas las pantallas. Cuando se ve visualizado
