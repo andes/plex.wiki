@@ -52,12 +52,9 @@ Mensajes con iconos arbitrarios
 ## Mejoras
 * Los mensajes deben estar en todas las pantallas como guía para el usuario
 * El mensaje debe ser único. Y se debe visualizar solo en la pantalla principal.
-* En caso de pantalla compartida/laterales. El mensaje se debe mostrar en
-* donde ocurre la primera acción.
-* En los campos de textos se puede incorporar palabras claves como ayuda
-* pero no el mensaje principal que lleve a la acción.
-* Iconos provenientes del UI KIT o nuevos, relacionados con el mensaje en
-* contexto aportando un marco contextual.
+* En caso de pantalla compartida/laterales. El mensaje se debe mostrar en donde ocurre la primera acción.
+* En los campos de textos se puede incorporar palabras claves como ayuda pero no el mensaje principal que lleve a la acción.
+* Iconos provenientes del UI KIT o nuevos, relacionados con el mensaje en contexto aportando un marco contextual.
 
 ## Estructuración de datos a nivel contenido
 Los datos de diferente tipo situados en una misma línea de texto, se dividen con un pipe '|'.<br>
