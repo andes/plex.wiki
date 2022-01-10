@@ -7,7 +7,7 @@ Empleando sus variantes siempre que se necesite (bold, italic, regular, extra bo
 **Ejemplo:** Pantalla estándar 1366x768 px = Título: 20 pt - Texto: 18 pt
 
 **Contexto del mensaje**
-Según el modulo con el que interactué el usuario,se ubicara centrado en la tarea, teniendo información de las etapas a realizar. **Ej:** Búsqueda de un paciente.
+Según el modulo con el que interactué el usuario,se ubicara centrado en la tarea teniendo información de las etapas a realizar. **Ej:** Búsqueda de un paciente.
 
 **Estructura del mensaje** 
 icono (Ui kit ANDES), título, texto y llamado a la acción por medio de una animación sobre el msj o sobre un _call to action_.
