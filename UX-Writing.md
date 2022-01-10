@@ -34,6 +34,8 @@ Mensajes de ayuda: No existe en los modulos
 #### Tercer caso:
 Mensajes de ayuda: Se repiten en diferentes pantallas
 
+`https://i.ibb.co/GpW30R2/Uxwriting-Mensajes-06.jpg" alt="Uxwriting-Mensajes-06" border="0"`
+
 ### Lineamiento: Contenido del mensaje
 Actualmente los mensajes estan comprendidos por un título, un subtítulo y un icono
 que acompaña. Este tipo de descripción no aparece en todas las pantallas y a su vez
